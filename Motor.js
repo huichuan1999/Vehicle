@@ -16,6 +16,7 @@ class Motor{
   seek(target){
     //生成一个指向target的力
     let force = p5.Vector.sub(target,this.pos);
+    //console.log(target.pos);
 
     //不然magnitude太大了看起来会瞬间传送
      force.setMag(this.motorSpeed);
@@ -55,15 +56,24 @@ class Motor{
 
   }
 
+  get position() {
+    return this.pos.copy();
+  }
+  
+
   show(){
     stroke(0);
     strokeWeight(2);
     push();
     translate(this.pos.x,this.pos.y);
-    rotate(this.vel.heading());
+    //rotate(this.vel.heading()); //取消Motor自动旋转
     rectMode(CENTER);
-    fill(0);
-    rect(0,0,10,10);
+    //noStroke();
+    //fill(255);
+    stroke(colorMotor);
+    noFill();
+    rect(0,0,10*adjustment,10);
+
     pop();
   }
 

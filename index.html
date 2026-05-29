@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/addons/p5.sound.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/addons/p5.sound.min.js"></script>
         <script src="https://cdn.jsdelivr.net/gh/hapticdata/toxiclibsjs@0.3.2/build/toxiclibs.js"></script>
     <link rel="stylesheet" type="text/css" href="style.css">
     <meta charset="utf-8" />
@@ -17,7 +17,16 @@
     <script src="Target.js"></script>
     <script src="Sensor.js"></script>
     <script src="gui.js"></script>
+    <script src="recording.js"></script>
+
+    <script src="shaders/frag_functions_default"></script>
+    <script src="shaders/frag"></script>
+    <script src="shaders/vert"></script>
 <!--     <script src="toxiclibs.js"></script>
     <script src="toxichelper.js"></script> -->
+    <button id="saveSettings">Save Settings</button>
+    <button id="loadSettings">Load Settings</button>
+    <button id="saveImage">Save Image</button>
+    <input type="file" id="fileInput" style="display:none">
   </body>
 </html>
